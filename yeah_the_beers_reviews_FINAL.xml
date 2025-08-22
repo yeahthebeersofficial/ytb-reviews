@@ -1,0 +1,1086 @@
+<?xml version="1.0" ?>
+<feed xmlns:reviews="http://www.google.com/shopping/reviews/schema/product/2.3/product_reviews.xsd" xmlns="http://www.w3.org/2005/Atom">
+  <title>Yeah The Beers! Product Reviews</title>
+  <link href="https://www.yeahthebeers.com"/>
+  <updated>2025-08-22T07:37:45Z</updated>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r001</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>Gavin E</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2025-07-14T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>Excellent beer and great hoodie</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>5</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://yeahthebeers.com/shop/p/hoodie-hops-bundle</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>YTB-HOODIE-BUNDLE</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r002</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>Emma P</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2025-05-23T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>1 beer was out of date by 2 months.</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>1</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://yeahthebeers.com/shop/p/hoodie-hops-bundle</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>YTB-HOODIE-BUNDLE</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r003</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>Declan F</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2025-05-04T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>Received as a gift, great idea &amp; surprise</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>5</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://yeahthebeers.com/shop/p/the-dabbler-dirty-dozen</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>SQ5022559</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r004</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>Sandra O</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2024-12-29T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>No written review provided.</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>5</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://yeahthebeers.com/shop/p/the-dabbler-dirty-dozen</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>SQ5022559</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r005</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>Jessica L</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2024-01-07T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>Amazing tasting beers, incredible customer service. A thousand percent recommend 🤙</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>5</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://www.yeahthebeers.com/shop/p/sour-puss-sixer</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>SQ7653257</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r006</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>Sue B</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2022-06-13T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>What a great selection of dark beers - it made a wonderful gift for a friend!</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>5</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://yeahthebeers.com/shop/p/death-by-chocolate-sixer</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>SQ7286026</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r007</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>Ebony C</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2025-03-11T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>Got this box for my partners birthday he really enjoyed the verity, super quick shipping and delivery all round super good and will be ordering again in the future</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>4</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://yeahthebeers.com/shop/p/the-mystery-dirty-dozen</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>SQ1912646</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r008</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>Travis H</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2025-01-13T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>Great bundle for beer lovers. Quality Aussie craft beers paired with a comfy hoodie. The fleece is soft and the beers are well-chosen</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>5</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://yeahthebeers.com/shop/p/hoodie-hops-bundle</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>YTB-HOODIE-BUNDLE</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r009</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>Erin C</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2024-12-31T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>Brilliant! I got worried because I had t used them before and my order was delayed due to the Christmas rush. They answered my email query within minutes on a weekend! Thank you guys. The status are great. Packaging is great. You will be my go to postal gift for beer lovers.</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>5</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://yeahthebeers.com/shop/p/dark-side-sixer</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>SQ5282207</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r010</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>Simone M</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2024-12-25T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>Good range of beers. All Australian indies. Was a good time!</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>5</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://yeahthebeers.com/shop/p/advent-calendar</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>SQ1486417</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r011</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>Vic P</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2024-12-13T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>Wow, what an awesome company to deal with! I ordered very late in November not expecting to receive it in time for my husband to start opening on 1 December but I was sooo wrong! Very fast transaction that made it the perfect gift as he received it just in time to start opening it the next day. He has been super excited opening it each day and has tried some weird and wonderful beers. He has loved the variety and has recommended it to many others. Great box to look at, easy to open and has been alot of fun. We will be a repeat customer. Thanks so much</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>5</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://yeahthebeers.com/shop/p/advent-calendar</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>SQ1486417</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r012</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>Carla M B</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2024-12-09T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>Great variety of beers I don't know exist. I love that it is exposing me to great Aussie brewers. Love it.</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>5</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://yeahthebeers.com/shop/p/advent-calendar</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>SQ1486417</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r013</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>Matt G</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2024-12-09T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>I am only on day 9 but loving the calendar. Arrived super fast and the selection so far has been great. Only a couple of far our cans but they were fun to try. Bring on Christmas 2025 so I can order it again.</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>5</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://yeahthebeers.com/shop/p/advent-calendar</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>SQ1486417</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r014</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>Felicity C</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2024-10-31T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>No written review provided.</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>5</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://yeahthebeers.com/shop/p/the-dabbler-dirty-dozen</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>SQ5022559</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r015</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>Tom D</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2024-10-24T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>The perfect 18 yo nephew present (usually impossible). He was stoked. And great customer service help.</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>5</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://yeahthebeers.com/shop/p/the-dabbler-dirty-dozen</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>SQ5022559</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r016</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>Penny T</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2024-10-22T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>Nice package for my daughter xmas</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>5</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://yeahthebeers.com/shop/p/the-dabbler-dirty-dozen</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>SQ5022559</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r017</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>Rory B</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2024-10-14T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>I purchased The Dirty Dozen as a gift for my son. Very pleased with how quickly the order was dispatched and also with update communication as it made its way to its destination. Thank you, will purchase again.</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>5</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://yeahthebeers.com/shop/p/the-dabbler-dirty-dozen</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>SQ5022559</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r018</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>Ellen M F</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2024-10-09T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>I bought 2 boxes. One for my husband and one for a party. Service great. So far my husband has not had one beer he hasn’t enjoyed. Thanks for the lovely packaged gift box. I will be ordering more for Christmas.</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>5</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://yeahthebeers.com/shop/p/the-dabbler-dirty-dozen</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>SQ5022559</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r019</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>Daniel L</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2024-10-07T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>Arrived amazingly quick and was well packaged. The selection was brilliant with a large portion of beers I have never seen before, which is impressive. Good price good everything. Yeah the beers!</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>5</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://yeahthebeers.com/shop/p/the-mystery-dirty-dozen</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>SQ1912646</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r020</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>Janine B</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2024-09-09T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>Fantastic service. When there was any confusion Dave called me to clarify. I'd just ask that there's an option for 12 dark beers rather than 6....</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>5</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://yeahthebeers.com/shop/p/dark-side-sixer</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>SQ5282207</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r021</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>Michael L</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2024-09-02T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>Easy order process, great selection and delivered in swiftly manner! Recipient was happy. Will recommend to others that need a last-minute surprise for the beer enthusiasts :)</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>5</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://yeahthebeers.com/shop/p/the-dabbler-dirty-dozen</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>SQ5022559</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r022</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>Lauren N</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2024-09-02T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>Excellent presentation! Such a wonderful gift for my husband on Father’s Day. Will definitely buy from Yeah, The Beers again.</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>5</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://yeahthebeers.com/shop/p/dark-side-sixer</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>SQ5282207</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r023</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>Matthew M</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2024-06-12T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>No written review provided.</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>5</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://yeahthebeers.com/shop/p/the-dabbler-dirty-dozen</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>SQ5022559</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r024</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>Blair M</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2024-05-22T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>No written review provided.</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>5</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://yeahthebeers.com/shop/p/dark-side-sixer</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>SQ5282207</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r025</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>Eddy D</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2024-04-11T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>Great beers, great service, great all round!</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>5</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://yeahthebeers.com/shop/p/the-mystery-dirty-dozen</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>SQ1912646</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r026</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>Travis H</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2024-04-08T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>Excellent selection of beers, always enjoyed. Good customer service as well.</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>5</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://yeahthebeers.com/shop/p/the-dabbler-dirty-dozen</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>SQ5022559</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r027</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>Mandy Z</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2024-01-19T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>My husband bloody LOVED his dirty dozen, especially being treated with the surprise of high quality, high octane brews! Thank you! Mandy</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>5</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://yeahthebeers.com/shop/p/the-dabbler-dirty-dozen</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>SQ5022559</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r028</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>Archibald C</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2024-01-03T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>Great set of delicious beers!</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>5</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://yeahthebeers.com/shop/p/bargain-box</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>SQ7871741</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r029</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>Veronica P</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2023-12-18T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>Very high alcohol content in a few , 60% nice enough 40% not that nice. I have given a few over the years this one not great value.</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>3</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://yeahthebeers.com/shop/p/advent-calendar</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>SQ1486417</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r030</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>Graeme S</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2023-10-20T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>Received this as a birthday gift... fantastic</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>5</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://yeahthebeers.com/shop/p/the-dabbler-dirty-dozen</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>SQ5022559</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r031</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>Nathan K</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2023-10-09T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>The beers supplied in the mystery pack were very enjoyable. However most cans were dented in some way, shape or form. The box was not dented however so I don’t think it was from shipping.</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>4</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://yeahthebeers.com/shop/p/the-dabbler-dirty-dozen</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>SQ5022559</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r032</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>Jessica C</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2023-06-19T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>Happy with my choice to gift some GF beers to a friend. Something small but effective. Easy to order and quick delivery to regional Victoria</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>5</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://yeahthebeers.com/shop/p/gluten-free-guzzler</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>SQ7375577</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r033</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>Jessica L</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2024-01-07T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>Amazing tasting beers, incredible customer service. A thousand percent recommend 🤙</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>5</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://www.yeahthebeers.com/shop/p/sour-puss-sixer</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>SQ7653257</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r034</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>Sarah A</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2023-01-11T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>Beers were great. Box arrived damaged and one of the cans had burst. Additional packing would be better in the future as we were only about to taste 5/6 beers.</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>3</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://yeahthebeers.com/shop/p/pale-in-comparison-sixer</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>SQ5025622</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r035</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>Sorrell S</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2023-04-11T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>We taste tested these at work for our Easter drinks. It provided the perfect activity for the afternoon. Fudge Beast was probably the worst (sorry). No one liked it. The Bondi Brewing Co. Tiramisu stout was kind of tasteless. Wasn't bad, but didn't taste like anything. The milk stouts were nice. Pioneer's was a stronger tasting stout. Stout lovers would like that. The Black Forest Gateau got good reviews from our group. Probably equal favourite with the Choc Halzelnut Pastry stout. That beer tasted exactly like it says. That one was fantastic. I would definitely buy this pack again.</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>5</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://yeahthebeers.com/shop/p/death-by-chocolate-sixer</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>SQ7286026</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r036</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>Sagar D</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2023-02-14T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>Best mix box of beers i have ever had, usually there are a 3-4 which are average but each one of the beers in the box were great and well worth it.</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>5</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://yeahthebeers.com/shop/p/bargain-box</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>SQ7871741</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r037</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>David L</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2023-02-14T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>Fanastic box of beers.! We told them what styles we liked and they really came to the party.! Loved every one of them. Great price and super fast delivery too.! Cheers - Craft Beer Nuts</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>5</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://yeahthebeers.com/shop/p/bargain-box</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>SQ7871741</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r038</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>Joseph G</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2023-01-05T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>Amazing service and a top notch pack. Cheers for accommodating my preferences and filling it with plenty of Juicy hazy IPA's.</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>5</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://yeahthebeers.com/shop/p/bargain-box</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>SQ7871741</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r039</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>J C</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2023-01-05T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>Best value beers ever</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>5</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://yeahthebeers.com/shop/p/bargain-box</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>SQ7871741</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r040</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>Daniel N</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2023-01-04T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>Quick delivery, amazing beers</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>5</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://yeahthebeers.com/shop/p/bargain-box</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>SQ7871741</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r041</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>Bradly S</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2023-01-04T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>Mad fast shipping right before Christmas, good job.</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>5</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://yeahthebeers.com/shop/p/bargain-box</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>SQ7871741</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r042</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>Ben F</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2023-01-04T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>A great selection for Christmas Day lunch</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>5</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://yeahthebeers.com/shop/p/bargain-box</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>SQ7871741</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r043</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>Jason G</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2023-01-04T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>Fantastic selection of beers at a bargain price and free delivery.</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>5</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://yeahthebeers.com/shop/p/bargain-box</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>SQ7871741</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r044</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>Thoai T</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2022-12-31T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>It was so easy shopping on the website. My friend loves the gift and shipping was fast. It’s a great gift to give someone if you don’t know what beers they like.</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>5</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://yeahthebeers.com/shop/p/the-mystery-sixer</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>SQ4225660</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r045</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>Molly R</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2022-12-28T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>I bought these for my partner and he was very satisfied with the beer selections. The shipping was super quick too so that’s great!</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>5</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://yeahthebeers.com/shop/p/the-mystery-sixer</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>SQ4225660</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r046</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>Lilly T</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2022-12-21T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>Fantastic mixed pack. Great for a gift. Would definitely recommended.</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>5</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://yeahthebeers.com/shop/p/the-mystery-dirty-dozen</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>SQ1912646</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r047</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>Holly N</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2022-10-07T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>Purchased this as a gift for a friend who described the beer selection as having &quot;some absolute bangers&quot;. Customer service was amazing their were delays due to Australia Post, however Emelie &amp; David went above and beyond to ensure that the gift arrived undamaged and to Neil.</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>5</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://yeahthebeers.com/shop/p/the-mystery-dirty-dozen</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>SQ1912646</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r048</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>Melissa B</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2022-09-18T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>No written review provided.</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>5</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://yeahthebeers.com/shop/p/dark-side-sixer</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>SQ5282207</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r049</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>Melissa B</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2022-09-01T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>No written review provided.</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>5</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://yeahthebeers.com/shop/p/the-mystery-dirty-dozen</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>SQ1912646</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r050</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>Jon M</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2022-09-01T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>Fabulous packaging…very interesting selection of dark beers…great delivery service….would thoroughly recommend</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>5</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://yeahthebeers.com/shop/p/dark-side-sixer</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>SQ5282207</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r051</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>Jemma G</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2022-08-08T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>Amazing selection! It’s great to see so many breweries jumping on board, and creating some delicious non alcoholic beers.</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>5</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://yeahthebeers.com/shop/p/non-alcoholic-mixed-dozen</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>SQ5566865</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r052</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>Warwick F</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2022-06-29T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>A personal fave here. Love the dark beers.</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>5</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://yeahthebeers.com/shop/p/death-by-chocolate-sixer</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>SQ7286026</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r053</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>Sue B</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2022-06-13T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>I wasn’t sure what sort of craft beer my friend drank so the mystery pack was a great idea! Lots of different styles that he really enjoyed.</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>5</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://yeahthebeers.com/shop/p/the-mystery-sixer</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>SQ4225660</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+  <entry>
+    <reviews:review>
+      <reviews:review_id>r054</reviews:review_id>
+      <reviews:reviewer>
+        <reviews:name>Sue B</reviews:name>
+      </reviews:reviewer>
+      <reviews:review_timestamp>2022-06-13T00:00:00Z</reviews:review_timestamp>
+      <reviews:content>What a great selection of dark beers - it made a wonderful gift for a friend!</reviews:content>
+      <reviews:review_rating>
+        <reviews:rating_value>5</reviews:rating_value>
+      </reviews:review_rating>
+      <reviews:review_url>https://yeahthebeers.com/shop/p/death-by-chocolate-sixer</reviews:review_url>
+      <reviews:product>
+        <reviews:product_ids>
+          <reviews:sku>SQ7286026</reviews:sku>
+        </reviews:product_ids>
+        <reviews:brand>Yeah, The Beers</reviews:brand>
+      </reviews:product>
+    </reviews:review>
+  </entry>
+</feed>
